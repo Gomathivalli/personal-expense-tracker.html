@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>View SQL - Expense Tracker</title>
+<style>
+body{font-family:Arial;background:#f4f4f4;margin:0}
+header{background:#4CAF50;color:white;padding:15px;text-align:center}
+.box{background:white;margin:20px;padding:20px;border-radius:10px;overflow:auto}
+pre{white-space:pre-wrap;font-size:14px}
+a{color:white;text-decoration:none}
+</style>
+</head>
+<body>
+<header><h2>Expense Tracker - Database (SQL)</h2><a href="index.html">← Back to Home</a></header>
+<div class="box"><pre id="sql">Loading...</pre></div>
+<script>
+fetch('https://raw.githubusercontent.com/Gomathivalli/personal-expense-tracker.html/main/Expense_tracker.sql')
+.then(r=>r.text()).then(t=>document.getElementById('sql').innerText=t)
+</script>
+</body>
+</html>
