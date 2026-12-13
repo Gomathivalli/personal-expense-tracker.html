@@ -233,6 +233,12 @@ margin-top:-500px;
     align-items: center;
     justify-content: center;
 }
+.src{
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+    margin-left:500px;
+}
 
 
 
